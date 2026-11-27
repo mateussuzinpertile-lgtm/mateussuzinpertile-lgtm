@@ -1,55 +1,44 @@
-<div align="center">
+# 👨‍💻 Olá! Seja bem-vindo(a) ao meu GitHub!
 
-# mateus 
+<img align="right" width="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight" />
 
-### Estudante de Desenvolvimento de Sistemas Web
+### 🚀 Sobre mim
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Desenvolvimento+Web;JavaScript+%7C+Python;Sempre+aprendendo+algo+novo" alt="Texto animado">
+Sou desenvolvedor apaixonado por tecnologia e programação, sempre buscando aprender, evoluir e desenvolver soluções através do código.
 
+Tenho interesse em desenvolvimento web, criação de aplicações e aprimoramento contínuo das minhas habilidades.
+
+### 🛠️ Tecnologias e ferramentas
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=js,php,mysql,html,css,git,github" />
 </div>
 
----
+### 📚 Conhecimentos
 
-## Sobre mim
+- **JavaScript:** Desenvolvimento de funcionalidades e interatividade.
+- **PHP:** Desenvolvimento back-end.
+- **MySQL:** Banco de dados e gerenciamento de informações.
+- **HTML5:** Estruturação de páginas web.
+- **CSS3:** Estilização e responsividade.
+- **Git:** Controle de versão.
+- **GitHub:** Hospedagem e gerenciamento de projetos.
 
-Sou estudante do curso técnico de Desenvolvimento de Sistemas Web no SENAI. Tenho conhecimentos em HTML, CSS, JavaScript e Python, com foco atual no desenvolvimento web.
-
-## Tecnologias
+### 📊 GitHub Stats
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github" alt="Tecnologias">
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&theme=tokyonight" />
 </div>
 
-## Estatísticas
+### 🌐 Vamos nos conectar?
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=seu-usuario&show_icons=true&theme=dark&hide_border=true&bg_color=000000" alt="Estatísticas do GitHub">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seu-usuario&layout=compact&theme=dark&hide_border=true&bg_color=000000" alt="Linguagens mais usadas">
-
-</div>
-
-## Contato
-
-<div align="center">
-
-<a href="https://github.com/seu-usuario">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://github.com/SEU_USUARIO">
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-<a href="mailto:seu-email@exemplo.com">
-<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</div>
 
 ---
 
 <div align="center">
-
-⭐ Obrigado por visitar meu perfil!
-
+  💻 *Transformando ideias em código e aprendizado em evolução.*
 </div>
