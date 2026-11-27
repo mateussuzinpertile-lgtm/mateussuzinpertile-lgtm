@@ -39,41 +39,23 @@ const eu = {
 
 ### 💻 Linguagens
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cs,php,c,cpp,go,rust,kotlin,dart,bash&perline=13" />
+  <img src="https://skillicons.dev/icons?i=js,php&perline=13" />
 </p>
 
 ### 🎨 Front-end
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,react,next,vue,nuxt,angular,svelte,vite,webpack&perline=13" />
-</p>
-
-### ⚙️ Back-end
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,flask,fastapi,spring,dotnet,laravel,graphql&perline=13" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap&perline=13" />
 </p>
 
 ### 🗄️ Bancos de Dados
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,firebase,supabase,prisma&perline=13" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres&perline=13" />
 </p>
 
-### 📱 Mobile
+### 🧰 Ferramentas & Ambiente
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,androidstudio,react,kotlin,swift&perline=13" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma&perline=13" />
 </p>
-
-### ☁️ DevOps & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,nginx,linux,githubactions,jenkins,terraform&perline=13" />
-</p>
-
-### 🧰 Ferramentas
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,figma,postman,jira,notion,npm,yarn,pnpm,jest,cypress&perline=13" />
-</p>
-
-> 💡 Edite o trecho `i=...` de cada linha para deixar só as tecnologias que você domina.
-> Lista completa de ícones: [skillicons.dev](https://skillicons.dev)
 
 ---
 
@@ -98,9 +80,9 @@ const eu = {
 
 | Projeto | Descrição | Tecnologias |
 |:--------|:----------|:------------|
-| 🔗 **[Projeto 1](https://github.com/SEU-USUARIO/projeto-1)** | Breve descrição do que ele faz | `React` `Node.js` `PostgreSQL` |
-| 🔗 **[Projeto 2](https://github.com/SEU-USUARIO/projeto-2)** | Breve descrição do que ele faz | `Next.js` `TypeScript` `Prisma` |
-| 🔗 **[Projeto 3](https://github.com/SEU-USUARIO/projeto-3)** | Breve descrição do que ele faz | `Python` `FastAPI` `Docker` |
+| 🔗 **[Projeto 1](https://github.com/SEU-USUARIO/projeto-1)** | Breve descrição do que ele faz | `HTML` `CSS` `JavaScript` |
+| 🔗 **[Projeto 2](https://github.com/SEU-USUARIO/projeto-2)** | Breve descrição do que ele faz | `PHP` `MySQL` `Bootstrap` |
+| 🔗 **[Projeto 3](https://github.com/SEU-USUARIO/projeto-3)** | Breve descrição do que ele faz | `PHP` `PostgreSQL` `Git` |
 
 </div>
 
